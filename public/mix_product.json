@@ -294,6 +294,18 @@
             "config": {}
         },
         {
+            "id":"cstextaigc",
+            "name": "Copysift-AIGC检测",
+            "price": 0,
+            "unit": 0,
+            "path": "/cstxtaigc",
+            "img": "/images/copysift.png",
+            "c_img": "/images/general_c.png",
+            "description": "适用于各种文章AIGC检测，支持中英文,支持官网验证真伪",
+            "tips": "",
+            "config": {}
+        },
+        {
             "id":"checkpass",
             "name": "checkpass查重",
             "price": 0,

@@ -1134,8 +1134,8 @@ async function processWechatPayment() {
                 }}</el-descriptions-item>
                 <el-descriptions-item v-if="formData.fileName" label="文件名">{{ formData.fileName
                 }}</el-descriptions-item>
-                <el-descriptions-item v-if="formData.wordCount" label="字数">{{ formData.wordCount.toLocaleString() }}
-                  字</el-descriptions-item>
+                <el-descriptions-item v-if="formData.wordCount" label="字符数">{{ formData.wordCount.toLocaleString() }}
+                  字符</el-descriptions-item>
                 <el-descriptions-item label="件数">
                   {{ formData.piece }}件
                 </el-descriptions-item>

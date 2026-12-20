@@ -1006,7 +1006,7 @@ async function processWechatPayment() {
             <div class="form-container">
               <el-form label-position="top" size="large">
                 <el-form-item label="标题">
-                  <el-input v-model="formData.title" placeholder="请输入论文标题" :maxlength="product.config?.title_max"
+                  <el-input v-model="formData.title" placeholder="请输入文章标题" :maxlength="product.config?.title_max"
                     show-word-limit />
                 </el-form-item>
 
@@ -1069,7 +1069,7 @@ async function processWechatPayment() {
                 </el-form-item>
 
                 <el-form-item style="margin-bottom: 0px;" v-if="formData.uploadType === 'text'" label="文本内容">
-                  <el-input v-model="formData.text" type="textarea" :rows="15" placeholder="请粘贴您的论文内容..."
+                  <el-input v-model="formData.text" type="textarea" :rows="15" placeholder="请粘贴您的文章内容..."
                     :minlength="product.config?.min_words" :maxlength="product.config?.max_words" show-word-limit />
                 </el-form-item>
                 <div class="price_tips_dev">
@@ -1106,7 +1106,7 @@ async function processWechatPayment() {
                 <el-descriptions-item :span="2" label="检测系统"><span style="color: var(--el-color-primary);">{{
                   product.name
                     }}</span></el-descriptions-item>
-                <el-descriptions-item label="论文标题">{{ formData.title }}</el-descriptions-item>
+                <el-descriptions-item label="文章标题">{{ formData.title }}</el-descriptions-item>
                 <el-descriptions-item label="作者">{{ formData.author }}</el-descriptions-item>
                 <el-descriptions-item v-if="formData.endTime != ''" label="发表日期">{{ formData.endTime
                 }}</el-descriptions-item>
@@ -1117,8 +1117,8 @@ async function processWechatPayment() {
                 <el-descriptions-item v-if="formData.zpclass != ''" label="学科">{{
                   getzpclassbyid(formData.zpclass)
                 }}</el-descriptions-item>
-                <el-descriptions-item v-if="formData.wordCount" label="字数">{{ formData.wordCount.toLocaleString() }}
-                  字</el-descriptions-item>
+                <el-descriptions-item v-if="formData.wordCount" label="字符数">{{ formData.wordCount.toLocaleString() }}
+                  字符</el-descriptions-item>
                 <el-descriptions-item label="件数">
                   <span :class="{ 'price-text': onlyCard }">{{ formData.piece }}件</span>
                 </el-descriptions-item>

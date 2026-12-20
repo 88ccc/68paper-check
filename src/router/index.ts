@@ -23,6 +23,11 @@ const router = createRouter({
           component: () => import('@/views/Check.vue'),
         },
         {
+          path: '/cstxtaigc',
+          name: 'CStxtaigc',
+          component: () => import('@/views/CStxtaigc.vue'),
+        },
+        {
           path: '/zpcheck',
           name: 'ZPCheck',
           component: () => import('@/views/ZPCheck.vue'),
