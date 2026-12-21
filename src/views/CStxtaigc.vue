@@ -959,7 +959,7 @@ async function processWechatPayment() {
             <div class="form-container">
               <el-form label-position="top" size="large">
                 <el-form-item label="标题">
-                  <el-input v-model="formData.title" placeholder="请输入论文标题" :maxlength="product.config?.title_max"
+                  <el-input v-model="formData.title" placeholder="请输入文章标题" :maxlength="product.config?.title_max"
                     show-word-limit />
                 </el-form-item>
 

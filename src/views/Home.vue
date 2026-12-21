@@ -65,6 +65,12 @@ function convertNumberToUnit(num: number) {
 }
 
 onMounted(async () => {
+  // if (productList.value.length == 1) {
+  //   //只有一个产品，直接跳转到提交页面
+  //   let item = productList.value[0];
+  //   goToCheck(item.id, item.path);
+  //   return;
+  // }
   let notice = await paxios.get("/check/get_product_notice?productid=home");
   if (notice.data.code == 0) {
 
@@ -195,7 +201,8 @@ function getProduct(id: string) {
                 <div style="padding: 5px 15px; min-height: 80px;">
                   <p>{{ getProduct(pid).description }}</p>
                 </div>
-                <h5 v-if="getProduct(pid).price > 0">{{ (getProduct(pid).price / 100).toFixed(2) }}元/{{ convertNumberToUnit(getProduct(pid).unit) }}</h5>
+                <h5 v-if="getProduct(pid).price > 0">{{ (getProduct(pid).price / 100).toFixed(2) }}元/{{
+                  convertNumberToUnit(getProduct(pid).unit) }}</h5>
                 <div style="text-align: center">
                   <el-button type="primary" @click="goToCheck(getProduct(pid).id, getProduct(pid).path)">去检测</el-button>
                 </div>
